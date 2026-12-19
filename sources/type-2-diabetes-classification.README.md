@@ -64,7 +64,7 @@ The previous notebook:
 - gave a hand-drawn "Key Predictors" bar chart that no analysis produced;
 - showed an MIT badge without a LICENSE file.
 
-All of this has been replaced with the analysis above. The repository name keeps its original spelling (`Diabtetes`) because renaming is a separate decision. GitHub redirects old URLs after a rename.
+All of this has been replaced with the analysis above. This repository was renamed from `Diabtetes` to `type-2-diabetes-classification`; existing GitHub repository links redirect to the new name.
 
 ## Author
 

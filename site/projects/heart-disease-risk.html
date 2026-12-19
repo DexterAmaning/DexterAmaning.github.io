@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Coronary Artery Disease Risk Model | Prince Kwarteng Amaning</title>
-  <meta name="description" content="A calibrated, leakage-free logistic regression for angiographic coronary artery disease on the UCI Cleveland data, with repeated cross-validation, confidence intervals and a sensitivity-targeted threshold.">
+  <meta name="description" content="A calibrated logistic regression for angiographic coronary artery disease on the UCI Cleveland referral cohort, with repeated cross-validation, confidence intervals and a sensitivity-targeted threshold.">
   <meta name="author" content="Prince Kwarteng Amaning">
   <link rel="canonical" href="https://dexteramaning.github.io/projects/heart-disease-risk.html">
   <meta name="theme-color" content="#0b2545">
@@ -59,7 +59,7 @@
         </nav>
         <p class="eyebrow">Cardiology · Clinical prediction model</p>
         <h1 id="page-title">Coronary artery disease risk model (UCI Cleveland)</h1>
-        <p class="finding">A calibrated logistic regression reached <strong>ROC-AUC 0.907 (95% CI 0.874–0.940)</strong> under repeated cross-validation and was at least as good as a random forest. Research and education only; not a clinical decision tool.</p>
+        <p class="finding">A calibrated logistic regression reached <strong>ROC-AUC 0.907 (95% CI 0.874–0.940)</strong> under repeated cross-validation, with a similar ROC-AUC and lower observed Brier score than a random forest. Research and education only; not a clinical decision tool.</p>
         <dl class="facts">
           <div><dt>Data</dt><dd>UCI Heart Disease, Cleveland; n = 303 patients referred for angiography</dd></div>
           <div><dt>Outcome</dt><dd>Any major vessel more than 50% narrowed</dd></div>
@@ -87,8 +87,8 @@
         <section id="question" aria-labelledby="question-title">
           <h2 id="question-title">The question</h2>
           <div class="prose">
-            <p>For patients already referred for angiography, can routinely recorded clinical and exercise-test variables estimate the probability of coronary artery disease, and are those probabilities trustworthy enough to act on?</p>
-            <p>The project treats the model as a <strong>risk estimator</strong>, not a classifier. It reports discrimination with confidence intervals, checks calibration, and chooses an operating threshold for a stated sensitivity target, because in a referral setting a missed case matters more than a false alarm.</p>
+            <p>For patients already referred for angiography, how well do clinical variables and specialist-test findings distinguish patients with and without angiographic coronary artery disease, and how well do the estimated probabilities match the observed outcomes?</p>
+            <p>The project evaluates a <strong>probabilistic classifier</strong>. It reports discrimination with confidence intervals, checks calibration, and chooses an operating threshold for a stated sensitivity target to illustrate the trade-off between missed cases and false positives. These are internal evaluation results, not evidence of clinical utility.</p>
           </div>
         </section>
 
@@ -139,7 +139,7 @@
                 <div class="axis-ticks"><span style="--v:0.8">0.80</span><span style="--v:0.85">0.85</span><span style="--v:0.9">0.90</span><span style="--v:0.95">0.95</span><span style="--v:1">1.00</span></div>
               </div>
             </div>
-            <figcaption class="chart-sub">Logistic regression 0.907 (0.874–0.940) and random forest 0.898 (0.865–0.931). The intervals overlap almost entirely: the simpler model is at least as good. Exact values are in the table below.</figcaption>
+            <figcaption class="chart-sub">Logistic regression 0.907 (0.874–0.940) and random forest 0.898 (0.865–0.931). The intervals overlap substantially. The observed estimates are similar, but this does not establish equivalence or non-inferiority. Exact values are in the table below.</figcaption>
           </figure>
 
           <div class="table-wrap" role="region" aria-labelledby="t-disc" tabindex="0">

@@ -9,10 +9,10 @@
       "sha256": "30fe9ef50f0a3e1b7df6412f22ec47fc969a254b80cbf6c4595a240fb7c28b30"
     },
     "diabetes": {
-      "repo": "DexterAmaning/Diabtetes",
-      "commit": "69fc039b1d36c896afb4b77b48689f8339f1d8b4",
-      "file": "sources/Diabtetes.README.md",
-      "sha256": "ae6742bf91cc38da8174de5f14c39385b8769a595a3da1db47ffadbf58d14669"
+      "repo": "DexterAmaning/type-2-diabetes-classification",
+      "commit": "d178f129425337e227aaaf3d09f81c2e7e2de13c",
+      "file": "sources/type-2-diabetes-classification.README.md",
+      "sha256": "6d4fd60cf4fd6ac9f3131dd77f30431a2ee3cda635cad9be3024418f01ac3008"
     },
     "autism": {
       "repo": "DexterAmaning/autism-screening-prediction",
