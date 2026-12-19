@@ -23,4 +23,4 @@ The site doesn't redistribute any dataset. Results describe analyses of third-pa
 
 ## Unaffected repositories
 
-This notice applies only to this website repository. The licences of the four project repositories (heart-disease-risk-prediction, Diabtetes, autism-screening-prediction, Forecasting-for-diabetes-using-prophet) are unchanged.
+This notice applies only to this website repository. The licences of the four project repositories (heart-disease-risk-prediction, type-2-diabetes-classification, autism-screening-prediction, Forecasting-for-diabetes-using-prophet) are unchanged.
