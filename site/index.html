@@ -11,7 +11,7 @@
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Prince Kwarteng Amaning">
   <meta property="og:title" content="Prince Kwarteng Amaning | Healthcare Data Science">
-  <meta property="og:description" content="Leakage-free, calibrated and reproducible healthcare models, with limitations stated beside every result.">
+  <meta property="og:description" content="Healthcare analytics, fold-wise model evaluation and reproducible research, with limitations stated beside results.">
   <meta property="og:url" content="https://dexteramaning.github.io/">
   <meta property="og:image" content="https://dexteramaning.github.io/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -87,7 +87,7 @@
           <article class="card">
             <span class="tag">Cardiology · Clinical prediction</span>
             <h3><a href="projects/heart-disease-risk.html">Coronary artery disease risk model</a></h3>
-            <p>Calibrated logistic regression on the UCI Cleveland cohort, with a sensitivity-targeted threshold chosen inside training folds and checked on unseen patients.</p>
+            <p>Calibrated logistic regression in the UCI Cleveland angiography referral cohort, with a sensitivity-targeted threshold evaluated on held-out folds. Not a population screening model.</p>
             <ul class="metrics" aria-label="Key results">
               <li>ROC-AUC <strong>0.907</strong></li>
               <li>Sensitivity <strong>0.896</strong> at a 90% target</li>
@@ -99,10 +99,10 @@
           <article class="card">
             <span class="tag">Health economics · Time series</span>
             <h3><a href="projects/medicaid-diabetes-spending.html">Medicaid spending on diabetes medicines</a></h3>
-            <p>Official CMS data, 2020–2024. GLP-1 receptor agonists rose from 19% to 53% of diabetes-medicine spending. A backtest found Prophet no better than a simple drift baseline.</p>
+            <p>Official CMS data, 2020–2024. GLP-1 receptor agonists rose from 19% to 53% of gross, pre-rebate diabetes-medicine spending. A limited backtest found Prophet no better than a drift baseline.</p>
             <ul class="metrics" aria-label="Key results">
-              <li>2024 spending <strong>$13.70bn</strong></li>
-              <li>Prophet 80% interval: <strong>0 of 10</strong> held-out values</li>
+              <li>2024 gross spending <strong>$13.70bn</strong></li>
+              <li>Prophet 80% interval covered <strong>0 of 10</strong> held-out values</li>
             </ul>
             <p class="card-foot" aria-hidden="true">Read the case study →</p>
           </article>
@@ -113,15 +113,15 @@
             <p>Shows that the dataset's ASD label is the questionnaire's own scoring rule, so “predicting autism” from it is circular, then asks what the data can answer.</p>
             <ul class="metrics" aria-label="Key results">
               <li>Label = scoring rule in <strong>704 of 704</strong> records</li>
-              <li>5-item short form sensitivity <strong>0.974</strong></li>
+              <li>5-item sensitivity vs full AQ-10 result <strong>0.974</strong></li>
             </ul>
             <p class="card-foot" aria-hidden="true">Read the case study →</p>
           </article>
 
           <article class="card">
-            <span class="tag">Endocrinology · Clinical prediction</span>
-            <h3><a href="projects/diabetes-risk.html">Type 2 diabetes risk model</a></h3>
-            <p>Treats the Pima dataset's impossible zero values as missing, imputes inside folds, and shows that the default threshold misses 43% of women with diabetes.</p>
+            <span class="tag">Endocrinology · Diagnostic classification</span>
+            <h3><a href="projects/diabetes-risk.html">Type 2 diabetes classification</a></h3>
+            <p>Treats impossible zeros as missing, imputes inside folds and shows that the default threshold misses 43% of women with diabetes. Includes diagnostic glucose; not future-risk prediction.</p>
             <ul class="metrics" aria-label="Key results">
               <li>ROC-AUC <strong>0.832</strong></li>
               <li>Sensitivity <strong>0.853</strong> at an 85% target</li>
@@ -152,7 +152,7 @@
         </div>
         <ul class="principles">
           <li>
-            <h3>Leakage-free evaluation</h3>
+            <h3>Fold-wise evaluation</h3>
             <p>Imputation, scaling, encoding and threshold selection are fitted inside cross-validation folds, never on the full dataset.</p>
           </li>
           <li>
@@ -173,7 +173,7 @@
           </li>
           <li>
             <h3>Documented self-correction</h3>
-            <p>Each public repository records what was wrong in its earlier version, such as an inverted target or placeholder data, and how it was fixed.</p>
+            <p>Each featured analysis records what was wrong in its earlier version, such as an inverted target or placeholder data, and how it was fixed.</p>
           </li>
         </ul>
       </div>
@@ -191,7 +191,7 @@
           <h3>Research interests</h3>
           <ul>
             <li>Oral-systemic health and the dental visit as a point of contact for health awareness (<a href="projects/nkabom.html">NKABOM</a>)</li>
-            <li>Evaluation and calibration of clinical prediction models (<a href="projects/heart-disease-risk.html">heart</a>, <a href="projects/diabetes-risk.html">diabetes</a>)</li>
+            <li>Evaluation and calibration of clinical classification models (<a href="projects/heart-disease-risk.html">heart</a>, <a href="projects/diabetes-risk.html">diabetes</a>)</li>
             <li>Validity of screening instruments and their labels (<a href="projects/autism-aq10-screening.html">AQ-10</a>)</li>
             <li>Pharmaceutical spending and health economics (<a href="projects/medicaid-diabetes-spending.html">Medicaid</a>)</li>
             <li>Responsible, reproducible healthcare data science (all projects)</li>
@@ -253,7 +253,7 @@
               <li>Physiologically impossible values treated as missing</li>
               <li>Label leakage and circular targets</li>
               <li>Referral vs screening populations and predictive values</li>
-              <li>Gross vs net (pre-rebate) drug spending</li>
+              <li>Gross (pre-rebate) vs net drug spending</li>
             </ul>
             <p class="evidence">Shown in: <a href="projects/autism-aq10-screening.html">autism</a>, <a href="projects/diabetes-risk.html">diabetes</a>, <a href="projects/medicaid-diabetes-spending.html">Medicaid</a></p>
           </div>

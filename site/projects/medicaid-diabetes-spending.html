@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Medicaid Diabetes Drug Spending | Prince Kwarteng Amaning</title>
-  <meta name="description" content="Analysis of official CMS data on Medicaid spending on diabetes medicines, 2020–2024: the rise of GLP-1 receptor agonists, the 2024 fall in insulin spending, and a backtest showing Prophet adds nothing over a drift baseline.">
+  <meta name="description" content="Analysis of official CMS data on Medicaid spending on diabetes medicines, 2020–2024: the rise of GLP-1 receptor agonists, the 2024 fall in insulin spending, and a limited backtest in which Prophet did not outperform a drift baseline.">
   <meta name="author" content="Prince Kwarteng Amaning">
   <link rel="canonical" href="https://dexteramaning.github.io/projects/medicaid-diabetes-spending.html">
   <meta name="theme-color" content="#0b2545">
@@ -59,7 +59,7 @@
         </nav>
         <p class="eyebrow">Health economics · Time series</p>
         <h1 id="page-title">Medicaid spending on diabetes medicines, 2020–2024</h1>
-        <p class="finding">Gross Medicaid spending on diabetes medicines rose from $7.78bn to $13.70bn. <strong>GLP-1 receptor agonists went from 19% to 53% of that spending</strong>, and a backtest showed that Prophet adds nothing over a simple drift baseline.</p>
+        <p class="finding">Gross Medicaid spending on diabetes medicines rose from $7.78bn to $13.70bn. <strong>GLP-1 receptor agonists went from 19% to 53% of that spending</strong>, and a limited backtest found that Prophet did not outperform a drift baseline.</p>
         <dl class="facts">
           <div><dt>Data</dt><dd>CMS Medicaid Spending by Drug (data year 2024 release), national totals</dd></div>
           <div><dt>Scope</dt><dd>Gross, pre-rebate spending, 2020–2024</dd></div>
@@ -185,7 +185,7 @@
 
           <ul class="prose">
             <li><strong>GLP-1 receptor agonists rose from 19% to 53% of diabetes-medicine spending.</strong> Most of the class's growth came from more claims rather than higher spending per claim.</li>
-            <li><strong>Diabetes spending peaked in 2023 ($14.82bn) and fell in 2024.</strong> The cause was insulin: gross spending fell 57% while claims fell 10.5%, consistent with the 2024 insulin list-price changes.</li>
+            <li><strong>Diabetes spending peaked in 2023 ($14.82bn) and fell in 2024.</strong> The decline was driven by lower reported insulin spending: gross spending fell 57% while claims fell 10.5%, consistent with the 2024 insulin list-price changes.</li>
             <li>Across all classes, most growth came from higher <em>spending per claim</em>. That reflects a shift towards branded incretins, not price increases on the same products.</li>
           </ul>
 
@@ -223,7 +223,7 @@
                 <div class="axis-ticks"><span style="--v:0">0%</span><span style="--v:10">10%</span><span style="--v:20">20%</span><span style="--v:30">30%</span><span style="--v:40">40%</span></div>
               </div>
             </div>
-            <figcaption class="chart-sub">Prophet performs no better than a drift line. Values, including the all-diabetes total, are in the table below.</figcaption>
+            <figcaption class="chart-sub">Prophet did not outperform a drift line in this backtest. Values, including the all-diabetes total, are in the table below.</figcaption>
           </figure>
 
           <div class="table-wrap" role="region" aria-labelledby="t-bt" tabindex="0">
@@ -240,7 +240,7 @@
           </div>
 
           <div class="prose">
-            <p>With annual data Prophet has no seasonality to model, and three training points can't support any changepoints, so it reduces to a straight line and adds nothing over simple baselines. No model anticipated the 2024 fall in insulin spending. The notebook's 2025–2026 numbers are therefore presented as <strong>illustrative trend scenarios, not forecasts</strong>.</p>
+            <p>With annual data Prophet has no seasonality to model, and three training points can't support any changepoints, so the fitted model reduces to a straight line and did not outperform the drift baseline in this backtest. No model anticipated the 2024 fall in insulin spending. The notebook's 2025–2026 numbers are therefore presented as <strong>illustrative trend scenarios, not forecasts</strong>.</p>
             <div class="notice notice-caution">
               <p><strong>Why no uncertainty intervals are shown.</strong> In the same backtest, Prophet's 80% interval contained <strong>0 of the 10</strong> held-out values (5 series × 2 years). Its interval reflects only the scatter of three points around a line, not real forecast error, and five annual observations are too few to validate an interval from any method.</p>
             </div>
